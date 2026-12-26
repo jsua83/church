@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=820">
+<title>지산교회 주보 2026-12-27 송년주일</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --green:#14532d; --gold:#a87b1e; --ink:#1f2a24; --line:#9fb0a5; --tint:#edf4ef; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family:'Noto Sans KR','Malgun Gothic',sans-serif; color:var(--ink); font-size:11.5pt; line-height:1.5; word-break:keep-all; background:#fff; }
+.page { width:210mm; height:297mm; overflow:hidden; position:relative; display:flex; flex-direction:column; background:#fff; }
+.page + .page { break-before:page; }
+@media screen { body { background:#dfe5e1; } .page { margin:6mm auto; box-shadow:0 1mm 4mm rgba(0,0,0,.18); } }
+.serif { font-family:'Noto Serif KR','Batang',serif; }
+.in8 { padding:14mm 17mm 12mm; }
+h2 { font-family:'Noto Serif KR','Batang',serif; font-size:19pt; font-weight:900; color:var(--green); padding-bottom:2.5mm; border-bottom:.5mm solid var(--green); line-height:1.3; }
+h3 { font-size:13pt; font-weight:800; color:var(--green); line-height:1.4; }
+a { color:var(--green); font-weight:700; }
+table { border-collapse:collapse; width:100%; table-layout:fixed; }
+td, th { border:.25mm solid var(--line); padding:0 2.5mm; }
+th { background:var(--tint); color:var(--green); font-weight:700; }
+.j { display:inline-block; text-align:justify; text-align-last:justify; }
+
+/* 1면 */
+.mast { position:relative; height:66mm; background:var(--green); color:#fff; flex:none; }
+.mast svg { position:absolute; inset:0; width:100%; height:100%; }
+.mast .in { position:absolute; inset:9mm 17mm auto; }
+.issue { display:flex; justify-content:space-between; font-size:9.5pt; }
+.row2 { display:flex; justify-content:space-between; margin-top:7mm; }
+.motto { font-size:15pt; font-weight:600; line-height:1.4; }
+.motto small { display:block; font-size:10pt; font-weight:400; }
+.church { text-align:right; }
+.church small { display:block; font-size:10pt; }
+.church b { font-size:33pt; font-weight:900; line-height:1.2; }
+.svc { margin:4mm 17mm 2.5mm; padding-bottom:2mm; border-bottom:.5mm solid var(--green); }
+.svc h1 { font-size:18pt; font-weight:900; color:var(--green); line-height:1.3; }
+.svc p { text-align:right; font-weight:600; font-size:11pt; }
+.order { flex:1; margin:0 17mm 10mm; display:flex; flex-direction:column; justify-content:space-between; }
+.r { display:grid; grid-template-columns:6mm 23mm 1fr 32mm; align-items:center; line-height:1.4; }
+.r .s { color:var(--gold); font-weight:700; }
+.r .n, .r .w { text-align:justify; text-align-last:justify; }
+.r .n { font-weight:700; }
+.r .c { display:flex; align-items:center; padding:0 4mm 0 6mm; white-space:nowrap; }
+.r .c::after { content:""; flex:1; border-bottom:.35mm dotted #8d9a91; margin-left:3mm; }
+.r .c:empty::after { margin-left:0; }
+.r .c u { text-decoration:none; width:14mm; color:var(--gold); font-weight:700; font-family:'Noto Sans KR',sans-serif; font-size:11pt; }
+.r .c.m { display:block; text-align:center; font-size:10.5pt; line-height:1.5; }
+.r .c.m::after { content:none; }
+.acct { margin-left:35mm; font-size:10pt; line-height:1.4; }
+.hl .c, .hl .n { color:var(--green); font-weight:800; }
+.hl .c { font-size:13pt; }
+
+/* 2면 */
+.two { display:grid; grid-template-columns:1fr 1fr; gap:0 10mm; }
+.bar { display:flex; justify-content:space-between; align-items:center; background:var(--green); color:#fff; padding:1.2mm 4mm; font-weight:700; font-size:12.5pt; }
+.lead { text-align:right; font-weight:600; margin:2.5mm 0 1.5mm; }
+.dl { display:grid; grid-template-columns:20mm 1fr; column-gap:6mm; line-height:1.72; }
+.dl dt { font-weight:700; text-align:justify; text-align-last:justify; }
+.mid { text-align:center; line-height:1.7; padding-top:3mm; }
+.p2 { justify-content:space-between; }
+.p2 table td, .p2 table th { height:8.6mm; }
+.p2 h3, .p8 h3 { margin-bottom:1.5mm; }
+.sp { display:flex; justify-content:space-between; }
+.c { text-align:center; }
+
+/* 3면 */
+.p3 { padding:10mm 15mm 8mm; font-size:9.7pt; line-height:1.43; justify-content:space-between; }
+.p3 h2 { font-size:16pt; padding-bottom:1.2mm; }
+.eve { border:.5mm solid var(--gold); text-align:center; padding:1.5mm 0; }
+.eve b { font-family:'Noto Serif KR',serif; font-size:16pt; font-weight:900; color:var(--green); letter-spacing:.25em; margin-right:-.25em; display:block; line-height:1.3; }
+.news { list-style:none; }
+.news li { display:grid; grid-template-columns:8mm 1fr; }
+.news .no { color:var(--gold); font-weight:700; }
+.ev { display:grid; grid-template-columns:68mm 1fr 27mm; }
+.fam { display:grid; grid-template-columns:13mm 1fr; }
+.fam > b { width:9mm; text-align:justify; text-align-last:justify; }
+.sick { display:grid; grid-template-columns:19mm 38mm 19mm 1fr; }
+.cn { display:inline-block; border:.25mm solid var(--ink); border-radius:3mm; padding:0 1.2mm; font-size:7.5pt; line-height:1.35; margin-right:1mm; }
+.p3 table td { height:5mm; text-align:center; }
+.cap { background:var(--tint); border:.25mm solid var(--line); border-bottom:0; padding:.5mm 3mm; font-weight:700; color:var(--green); }
+.cap span { color:var(--ink); font-weight:400; margin-left:3mm; }
+.verse { border:.25mm solid var(--line); text-align:center; padding:1mm; }
+.about { display:grid; grid-template-columns:23mm 1fr 23mm; align-items:center; text-align:center; gap:3mm; font-size:9.2pt; }
+.about svg { width:20mm; height:20mm; display:block; margin:.5mm auto 0; }
+.about b { font-size:8.5pt; line-height:1.2; }
+.foot { border-top:.3mm solid var(--green); padding-top:1.5mm; display:flex; justify-content:space-between; font-weight:600; }
+
+/* 4면 */
+.sub { display:flex; justify-content:space-between; align-items:baseline; font-size:14pt; font-weight:700; margin:4mm 0 3mm; }
+.sub span { font-size:12pt; color:var(--gold); }
+.word { flex:1; display:flex; flex-direction:column; justify-content:space-between; font-size:12pt; line-height:1.4; }
+
+/* 5면 */
+.p5 { justify-content:space-between; font-size:12pt; line-height:1.6; }
+.p5 h2 small { font-family:'Noto Sans KR',sans-serif; font-size:11.5pt; font-weight:600; margin-left:4mm; color:var(--ink); }
+.meta { display:grid; grid-template-columns:14mm 1fr; }
+.meta b { color:var(--gold); }
+.p5 .txt p { margin-top:1.8mm; }
+.q p { margin-top:3mm; }
+.q p, .ol p { padding-left:6mm; text-indent:-6mm; }
+.box { border:.3mm solid var(--line); height:21mm; margin:1.5mm 0 2.5mm 6mm; }
+.ol .d { padding-left:10mm; text-indent:-3.5mm; }
+
+/* 6면 */
+.p6 { padding-top:12mm; padding-bottom:10mm; justify-content:space-between; font-size:10pt; }
+.p6 td, .p6 th { padding:0 .5mm; text-align:center; height:6.7mm; line-height:1.15; }
+.p6 .g th { height:8.6mm; font-size:11.5pt; }
+.p6 .h td { font-weight:700; height:8mm; }
+.p6 .half { border-left:.5mm solid var(--green); }
+.p6 .tot td { font-weight:700; }
+.p6 .ms td { height:7mm; font-size:10.5pt; }
+
+/* 7면 */
+.p7 { justify-content:space-between; }
+.give { text-align:right; font-size:10.5pt; }
+.p7 h3 { font-size:12.5pt; }
+.p7 h3::before { content:"✝"; font-family:'Segoe UI Symbol'; color:var(--gold); margin-right:1.5mm; font-weight:400; }
+.p7 h3.d::before { content:"◆"; font-size:9pt; }
+.names { display:grid; grid-template-columns:repeat(13,1fr); font-size:10.8pt; line-height:2.05; margin-left:3mm; white-space:nowrap; }
+.one { display:flex; gap:6mm; align-items:baseline; }
+.one p { display:flex; gap:3mm; font-size:10.8pt; }
+.p7 td, .p7 th { height:8mm; text-align:center; }
+
+/* 8면 */
+.p8 { justify-content:space-between; font-size:10.8pt; }
+.p8 .t1 td, .p8 .t1 th { height:7.4mm; text-align:center; line-height:1.3; }
+.p8 .t1 .l { text-align:left; padding-left:5mm; }
+.tm { display:inline-grid; grid-template-columns:11mm 13mm 1fr; text-align:left; width:39mm; }
+.tm i { font-style:normal; text-align:right; padding-right:2mm; }
+.plan > div { border:.25mm solid var(--line); }
+.plan { display:grid; grid-template-columns:1fr 1fr; }
+.plan > div + div { border-left:0; }
+.plan h4 { background:var(--tint); color:var(--green); padding:1mm 4mm; border-bottom:.25mm solid var(--line); font-size:11pt; }
+.plan dl { display:grid; grid-template-columns:19mm 1fr; padding:2mm 4mm; line-height:1.62; }
+.plan dt { font-weight:700; color:var(--gold); }
+.ppl { display:grid; grid-template-columns:1fr 1fr; gap:0 8mm; }
+.ppl dl { display:grid; grid-template-columns:18mm 1fr; gap:0 6mm; line-height:1.68; align-content:start; }
+.ppl dt { font-weight:700; text-align:justify; text-align-last:justify; }
+</style>
+</head>
+<body>
+
+<!-- 1면 -->
+<section class="page">
+<header class="mast">
+    <svg viewBox="0 0 210 66" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="#f3d583">
+        <path d="M105 13 L106.3 24.7 L113 26 L106.3 27.3 L105 47 L103.7 27.3 L97 26 L103.7 24.7Z"/>
+        <circle cx="84" cy="21" r=".45"/><circle cx="91" cy="38" r=".35"/><circle cx="121" cy="39" r=".45"/><circle cx="117" cy="19" r=".3"/><circle cx="74" cy="42" r=".4"/><circle cx="136" cy="44" r=".35"/><circle cx="30" cy="46" r=".4"/><circle cx="180" cy="46" r=".4"/><circle cx="54" cy="45" r=".3"/>
+      </g>
+      <path d="M0 56 Q40 45 82 54 T160 53 T210 50 V66 H0Z" fill="#0e4024"/>
+      <!-- 베들레헴 마을 -->
+      <path d="M78 60 V54 H83 V51.5 H88 V54.5 H91 V52.5 A3 3 0 0 1 97 52.5 V55 H100 L105 50.5 L110 55 H113 V51 H118 V54 H121 V52.8 A2.6 2.6 0 0 1 126.2 52.8 V55 H131 V65 H78Z" fill="#092d19"/>
+      <g fill="#f3d583"><rect x="103.6" y="55.2" width="2.8" height="4.8"/><rect x="85" y="54" width="1" height="1.5"/><rect x="115" y="53.5" width="1" height="1.5"/><rect x="93.5" y="54" width="1" height="1.5"/><rect x="123" y="55" width="1" height="1.5"/></g>
+      <path d="M0 62 Q55 55 105 60 T210 58 V66 H0Z" fill="#fff"/>
+    </svg>
+    <div class="in">
+      <div class="issue"><span>1976년 8월 1일 설립</span><span>제 52권 5호 &nbsp; 2026년 12월 27일</span></div>
+      <div class="row2">
+        <div class="motto serif">네가 나를 사랑하느냐?<small>요 21:15~17</small></div>
+        <div class="church serif"><small>기독교대한성결교회</small><b>지산교회</b></div>
+      </div>
+    </div>
+  </header>
+  <div class="svc"><h1 class="serif">송년주일 / 성탄 후 첫 번째 주일</h1><p>주일축제 &nbsp; 1부 집례 김바울 목사 &nbsp; 2-3부 집례 정재학 목사</p></div>
+  <div class="order">
+    <div class="r"><i class="s"></i><span class="n">예 배 기 원</span><span class="c"></span><span class="w">집 례 자</span></div>
+    <div class="r"><i class="s"></i><span class="n">경 배 찬 양</span><span class="c"></span><span class="w">다 같 이</span></div>
+    <div class="r"><span class="s">*</span><span class="n">교 독 문</span><span class="c">64번 시편148편</span><span class="w">다 같 이</span></div>
+    <div class="r"><span class="s">*</span><span class="n">신 앙 고 백</span><span class="c">사도신경</span><span class="w">다 같 이</span></div>
+    <div class="r"><span class="s">*</span><span class="n">사 명 선 언</span><span class="c m">나는 하나님의 사역자로 하나님 나라에 대한 거룩한 비전을<br>가지고 세상에 나아가 사람에게 복음을 전하고 그들을<br>교회 공동체 안에서 훈련하고 세워서 가정과 직장 그리고<br>지역사회 속에서도 공헌하는 축복된 삶을 산다.</span><span class="w">다 같 이</span></div>
+    <div class="r"><i class="s"></i><span class="n">참 회 기 도</span><span class="c">1부 신예찬 목사 &nbsp;2부 이동부 권사 &nbsp;3부 이인섭 장로</span><span class="w">앉 아 서</span></div>
+    <div class="r"><i class="s"></i><span class="n">주 기 도 송</span><span class="c">635장</span><span class="w">다 같 이</span></div>
+    <div class="r"><i class="s"></i><span class="n">성 경 봉 독</span><span class="c"><u>1부</u>누가복음 4:16-21(신 93면)</span><span class="w">집 례 자</span></div>
+    <div class="r"><i class="s"></i><span></span><span class="c"><u>2-3부</u>요한복음 21:15-17(신 185면)</span><span class="w">홍성환 안수집사</span></div>
+    <div><div class="r"><span class="s">*</span><span class="n">봉 헌 찬 송</span><span class="c">315장</span><span class="w">다같이 일어서서</span></div>
+      <p class="acct">온라인 헌금계좌 국민 260201-04-160381 &lt;기독교대한성결교회 지산교회&gt;</p></div>
+    <div class="r"><i class="s"></i><span class="n">목 회 기 도</span><span class="c"></span><span class="w">집 례 자</span></div>
+    <div class="r"><i class="s"></i><span class="n">성 도 교 제</span><span class="c"></span><span class="w">다같이 일어서서</span></div>
+    <div class="r"><i class="s"></i><span class="n">교 회 소 식</span><span class="c"></span><span class="w">집 례 자</span></div>
+    <div class="r"><i class="s"></i><span class="n">찬 양</span><span class="c"><u>2부</u>지금까지 지내온 것</span><span class="w">마리아 중창단</span></div>
+    <div class="r"><i class="s"></i><span></span><span class="c"><u>3부</u>원해</span><span class="w">할렐루야 찬양대</span></div>
+    <div class="r hl"><i class="s"></i><span class="n">설 교</span><span class="c serif"><u>1부</u>낯설게 보는 성탄절</span><span class="w">김바울 목사</span></div>
+    <div class="r hl"><i class="s"></i><span></span><span class="c serif"><u>2-3부</u>네가 나를 사랑하느냐?</span><span class="w">정재학 목사</span></div>
+    <div class="r"><span class="s">*</span><span class="n">찬 송</span><span class="c">주님 다시 오실 때까지</span><span class="w">다같이 일어서서</span></div>
+    <div class="r"><span class="s">*</span><span class="n">축 도</span><span class="c"></span><span class="w">정재학 목사</span></div>
+  </div>
+</section>
+
+<!-- 2면 -->
+<section class="page p3">
+  <h2>푸른 동산 행복한 사람들의 소식</h2>
+  <div class="eve"><b>송구영신예배</b>12월 31일(목) 오후 11시 &nbsp;&nbsp;&nbsp; 장소: 본당<br>새해 소원하는 내용을 담아 기도제목과 신년 감사예물을 준비하시기 바랍니다.</div>
+  <p><b style="color:var(--green)">환영합니다.</b> 새로 오신 분들과 교회등록을 원하시는 분들을 주님의 이름으로 따뜻하게 환영하며 축복합니다. 예배 후에 만남이 있습니다. 기쁨으로 교제에 참여해 주시기 바랍니다.</p>
+  <ol class="news">
+    <li><span class="no">1.</span><div>오늘은 송년주일입니다. 한 해 동안 지켜주시고 은혜를 내려주신 하나님께 영광을 돌리며 교회를 위해 헌신하신 모든 성도님들께 감사를 드립니다.</div></li>
+    <li><span class="no">2.</span><div>금주 금요기도회(1월 1일)은 가족과 함께 합니다.</div></li>
+    <li><span class="no">3.</span><div class="ev"><b>신년축하감사예배</b><span>1월 3일(주) 오전 7시 30분, 9시, 11시</span><span>장소: 본당</span></div></li>
+    <li><span class="no">4.</span><div class="ev"><b>임직자 헌신예배</b><span>1월 3일(주) 오후 1시 30분</span><span>장소: 본당</span></div></li>
+    <li><span class="no">5.</span><div class="ev"><span><b>임직자 후보자 교육</b>(장로 권사 안수집사)</span><span>1월 9일(토) 오후 1시-6시</span><span>장소: 교회</span></div></li>
+    <li><span class="no">6.</span><div><b>교육부서 겨울캠프</b>
+      <div class="ev"><span>청년부 겨울수련회</span><span>1월 8일(금) ~ 9일(토)</span><span>장소: 교회</span></div>
+      <div class="ev"><span>청소년부 겨울수련회</span><span>1월 8일(금) ~ 10일(주)</span><span>장소: 교회</span></div>
+      <div class="ev"><span>유치부 겨울성경학교</span><span>1월 30일(토) ~ 31일(주)</span><span>장소: 교회</span></div>
+      <div class="ev"><span>어린이부 겨울성경학교</span><span>2월 18일(목) ~ 20일(토)</span><span>장소: 교회</span></div></div></li>
+    <li><span class="no">7.</span><div class="ev"><b>구역장·기관장 수련회</b><span>1월 15일(금) 오후 8시</span><span>장소: 본당</span></div></li>
+    <li><span class="no">8.</span><div>2026년도 봉사자 선물과 2027년 새해 달력이 준비되어 있습니다.</div></li>
+    <li><span class="no">9.</span><div>2026년도 기부금 증명서가 필요하신 분은 사무실로 미리 신청하시기 바랍니다.</div></li>
+    <li><span class="no">10.</span><div><b>성경통독</b> &nbsp;<span class="cn">507</span>김경수 권사 &nbsp;<span class="cn">508</span>최민희 집사</div></li>
+    <li><span class="no">11.</span><div>매일 정오 1분 기도하기</div></li>
+    <li><span class="no">12.</span><div><b>교우소식</b>
+      <div class="fam"><b>결 혼</b><div>오하륜 군(오원선 안수집사 김은자 권사 아들) 신부 요시자와 미유 양<br>1월 2일(토) 오전 11시 30분 &nbsp;&nbsp; 블루미파티하우스 애플홀(신흥로 170-1)</div></div>
+      <div class="fam"><b>입 원</b><div><div class="sick"><span>김상진 집사</span><span>바른성모정형외과</span><span>김동열 집사</span><span>한울타리요양원</span><span>노재녀 집사</span><span>샤미나드의 집</span><span>양봉임 집사</span><span>더편한 소사요양병원</span><span>권영순 권사</span><span>다봄 요양원</span></div>병환 중에 있는 성도들의 쾌유를 위하여 중보기도 바랍니다.</div></div></div></li>
+    <li><span class="no">13.</span><div><b>1월 헌금위원</b><br>①정의용 김재원 ②진수빈 김중열 ③정의용 이석호 ④김윤수 김중열 ⑤정의용 장인상<br><b>1월 꽃꽂이헌금</b><br>①김정래, 이인섭, 장현준 ②윤이솔 ③최완철 김경수, 이정빈 ④박덕규</div></li>
+    <li><span class="no">14.</span><div>이번 주 식당봉사 - 5남 / 12-13여 &nbsp;&nbsp; 다음 주 - 6남 / 4여</div></li>
+    <li><span class="no">15.</span><div>지산교회 &amp; 건주병원(관절, 척추, 내과, 종합장검진) 의료업무협약(위치: 역곡 홈플러스 옆)</div></li>
+    <li><span class="no">16.</span><div>말씀 자료방 링크 &nbsp; <a href="https://jsua83.github.io">https://jsua83.github.io</a></div></li>
+  </ol>
+  <div><p class="cap">금주 성경 읽기 안내<span>365일 공동체 성경읽기표</span></p>
+    <table><colgroup><col style="width:9mm"><col><col style="width:9mm"><col></colgroup>
+      <tr><th>주</th><td>요한계시록 5 ~ 8장 / 시편 51편</td><th>목</th><td>요한계시록 20 ~ 22장 / 시편 55편</td></tr>
+      <tr><th>월</th><td>요한계시록 9 ~ 12장 / 시편 52편</td><th>금</th><td>창세기 1 ~ 2장 / 시편 1편</td></tr>
+      <tr><th>화</th><td>요한계시록 13 ~ 16장 / 시편 53편</td><th>토</th><td>창세기 3 ~ 6장 / 시편 2편</td></tr>
+      <tr><th>수</th><td>요한계시록 17 ~ 19장 / 시편 54편</td><th></th><td></td></tr>
+    </table></div>
+  <div><p class="cap">금주 말씀 암송 안내<span>D - 그리스도 제자의 자격 &lt; 견고함 &gt;</span></p>
+    <p class="verse">너희가 피곤하여 낙심하지 않기 위하여 죄인들이 이같이 자기에게<br>거역한 일을 참으신 이를 생각하라 (히 12:3)</p></div>
+  <div class="about"><div><b>YouTube</b><svg viewBox="-2 -2 37 37" shape-rendering="crispEdges"><path d="M1 0h6v1h-6zM9 0h3v1h-3zM13 0h3v1h-3zM17 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h2v1h-2zM15 1h1v1h-1zM21 1h2v1h-2zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h3v1h-3zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM21 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h2v1h-2zM14 3h2v1h-2zM19 3h3v1h-3zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM12 4h4v1h-4zM18 4h3v1h-3zM23 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h2v1h-2zM13 5h2v1h-2zM16 5h2v1h-2zM21 5h2v1h-2zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM9 7h1v1h-1zM12 7h2v1h-2zM24 7h1v1h-1zM0 8h2v1h-2zM5 8h3v1h-3zM9 8h2v1h-2zM12 8h1v1h-1zM14 8h2v1h-2zM17 8h4v1h-4zM22 8h3v1h-3zM28 8h2v1h-2zM0 9h5v1h-5zM7 9h2v1h-2zM10 9h1v1h-1zM14 9h1v1h-1zM22 9h2v1h-2zM25 9h1v1h-1zM27 9h2v1h-2zM30 9h2v1h-2zM0 10h1v1h-1zM2 10h2v1h-2zM5 10h2v1h-2zM8 10h2v1h-2zM11 10h2v1h-2zM18 10h1v1h-1zM21 10h2v1h-2zM25 10h1v1h-1zM29 10h1v1h-1zM31 10h1v1h-1zM0 11h1v1h-1zM3 11h1v1h-1zM7 11h1v1h-1zM10 11h2v1h-2zM14 11h3v1h-3zM20 11h1v1h-1zM22 11h3v1h-3zM27 11h1v1h-1zM30 11h1v1h-1zM2 12h2v1h-2zM5 12h6v1h-6zM13 12h2v1h-2zM16 12h1v1h-1zM19 12h1v1h-1zM23 12h2v1h-2zM26 12h1v1h-1zM31 12h2v1h-2zM3 13h2v1h-2zM10 13h1v1h-1zM12 13h3v1h-3zM17 13h1v1h-1zM20 13h2v1h-2zM23 13h1v1h-1zM25 13h3v1h-3zM31 13h2v1h-2zM1 14h1v1h-1zM4 14h4v1h-4zM13 14h4v1h-4zM18 14h1v1h-1zM21 14h2v1h-2zM25 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM0 15h1v1h-1zM5 15h1v1h-1zM7 15h3v1h-3zM12 15h3v1h-3zM16 15h1v1h-1zM18 15h3v1h-3zM22 15h2v1h-2zM25 15h3v1h-3zM30 15h1v1h-1zM32 15h1v1h-1zM0 16h2v1h-2zM3 16h2v1h-2zM6 16h2v1h-2zM10 16h1v1h-1zM12 16h1v1h-1zM14 16h2v1h-2zM19 16h1v1h-1zM23 16h3v1h-3zM27 16h2v1h-2zM31 16h1v1h-1zM1 17h1v1h-1zM3 17h2v1h-2zM8 17h1v1h-1zM10 17h1v1h-1zM16 17h2v1h-2zM19 17h3v1h-3zM23 17h2v1h-2zM26 17h2v1h-2zM29 17h1v1h-1zM31 17h2v1h-2zM2 18h1v1h-1zM6 18h2v1h-2zM9 18h1v1h-1zM12 18h4v1h-4zM18 18h3v1h-3zM23 18h1v1h-1zM25 18h2v1h-2zM28 18h1v1h-1zM32 18h1v1h-1zM1 19h2v1h-2zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM30 19h1v1h-1zM3 20h1v1h-1zM5 20h2v1h-2zM10 20h2v1h-2zM15 20h2v1h-2zM19 20h1v1h-1zM21 20h5v1h-5zM28 20h1v1h-1zM31 20h1v1h-1zM0 21h1v1h-1zM4 21h2v1h-2zM7 21h2v1h-2zM10 21h1v1h-1zM12 21h2v1h-2zM15 21h1v1h-1zM17 21h2v1h-2zM23 21h1v1h-1zM27 21h3v1h-3zM31 21h1v1h-1zM0 22h1v1h-1zM3 22h4v1h-4zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h3v1h-3zM21 22h2v1h-2zM25 22h1v1h-1zM27 22h3v1h-3zM31 22h1v1h-1zM0 23h1v1h-1zM3 23h2v1h-2zM12 23h2v1h-2zM15 23h1v1h-1zM22 23h2v1h-2zM25 23h1v1h-1zM27 23h4v1h-4zM0 24h2v1h-2zM3 24h1v1h-1zM6 24h2v1h-2zM9 24h5v1h-5zM16 24h1v1h-1zM21 24h1v1h-1zM24 24h5v1h-5zM31 24h1v1h-1zM8 25h1v1h-1zM16 25h4v1h-4zM24 25h1v1h-1zM28 25h3v1h-3zM32 25h1v1h-1zM0 26h7v1h-7zM8 26h2v1h-2zM11 26h2v1h-2zM15 26h4v1h-4zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h4v1h-4zM15 27h2v1h-2zM23 27h2v1h-2zM28 27h3v1h-3zM32 27h1v1h-1zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM10 28h2v1h-2zM15 28h1v1h-1zM19 28h1v1h-1zM21 28h2v1h-2zM24 28h6v1h-6zM32 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM9 29h2v1h-2zM12 29h5v1h-5zM18 29h1v1h-1zM20 29h2v1h-2zM23 29h1v1h-1zM28 29h5v1h-5zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM11 30h1v1h-1zM15 30h5v1h-5zM22 30h4v1h-4zM27 30h2v1h-2zM31 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM12 31h2v1h-2zM20 31h1v1h-1zM22 31h1v1h-1zM25 31h6v1h-6zM0 32h7v1h-7zM8 32h1v1h-1zM12 32h1v1h-1zM14 32h3v1h-3zM19 32h1v1h-1zM23 32h2v1h-2zM26 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg></div>
+    <p>지산교회는 1976년 8월1일 설립된 교회로 현재 50년의 역사를 지니고 있습니다.<br>본 교회는 김수환 목사가 개척한 이후로 정통신앙을 지향하고 있습니다.<br>교역자로는 김수환 목사 김영모 목사의 뒤를 이어 현재는 정재학 목사가 담임하고 있습니다. 푸른 동산 행복한 사람들의 모임인 지산성결교회가 여러분의 희망이 되겠습니다.<br>하나님은 당신을 사랑하십니다.</p>
+    <div><b>home page</b><svg viewBox="-2 -2 33 33" shape-rendering="crispEdges"><path d="M0 0h7v1h-7zM8 0h6v1h-6zM15 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM11 1h2v1h-2zM15 1h2v1h-2zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h2v1h-2zM12 2h5v1h-5zM19 2h2v1h-2zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h5v1h-5zM15 3h1v1h-1zM17 3h1v1h-1zM20 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h3v1h-3zM14 4h1v1h-1zM16 4h1v1h-1zM19 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM11 5h2v1h-2zM16 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h2v1h-2zM12 7h1v1h-1zM14 7h1v1h-1zM19 7h1v1h-1zM1 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM20 8h2v1h-2zM27 8h2v1h-2zM0 9h1v1h-1zM2 9h2v1h-2zM7 9h1v1h-1zM9 9h3v1h-3zM13 9h1v1h-1zM15 9h2v1h-2zM19 9h2v1h-2zM23 9h5v1h-5zM0 10h1v1h-1zM2 10h2v1h-2zM5 10h5v1h-5zM12 10h5v1h-5zM20 10h1v1h-1zM22 10h2v1h-2zM25 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM4 11h2v1h-2zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h2v1h-2zM18 11h2v1h-2zM21 11h3v1h-3zM25 11h1v1h-1zM1 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h4v1h-4zM14 12h2v1h-2zM19 12h1v1h-1zM21 12h3v1h-3zM27 12h1v1h-1zM0 13h1v1h-1zM3 13h3v1h-3zM8 13h2v1h-2zM12 13h3v1h-3zM18 13h3v1h-3zM22 13h1v1h-1zM24 13h2v1h-2zM28 13h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM12 14h2v1h-2zM18 14h1v1h-1zM22 14h1v1h-1zM1 15h2v1h-2zM7 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h2v1h-2zM18 15h2v1h-2zM21 15h2v1h-2zM25 15h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM8 16h1v1h-1zM11 16h1v1h-1zM14 16h2v1h-2zM18 16h4v1h-4zM25 16h2v1h-2zM0 17h1v1h-1zM3 17h2v1h-2zM7 17h1v1h-1zM10 17h1v1h-1zM13 17h2v1h-2zM16 17h1v1h-1zM18 17h3v1h-3zM22 17h3v1h-3zM28 17h1v1h-1zM0 18h3v1h-3zM5 18h4v1h-4zM10 18h1v1h-1zM14 18h1v1h-1zM16 18h2v1h-2zM19 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM0 19h1v1h-1zM2 19h3v1h-3zM7 19h1v1h-1zM12 19h5v1h-5zM21 19h2v1h-2zM24 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM2 20h2v1h-2zM5 20h3v1h-3zM10 20h1v1h-1zM12 20h3v1h-3zM17 20h2v1h-2zM20 20h5v1h-5zM26 20h1v1h-1zM28 20h1v1h-1zM8 21h3v1h-3zM12 21h1v1h-1zM15 21h1v1h-1zM17 21h2v1h-2zM20 21h1v1h-1zM24 21h4v1h-4zM0 22h7v1h-7zM8 22h3v1h-3zM12 22h4v1h-4zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h2v1h-2zM12 23h1v1h-1zM14 23h5v1h-5zM20 23h1v1h-1zM24 23h2v1h-2zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h4v1h-4zM17 24h1v1h-1zM19 24h6v1h-6zM27 24h2v1h-2zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM10 25h1v1h-1zM12 25h2v1h-2zM17 25h3v1h-3zM21 25h1v1h-1zM23 25h1v1h-1zM25 25h3v1h-3zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM9 26h3v1h-3zM13 26h1v1h-1zM15 26h3v1h-3zM19 26h4v1h-4zM24 26h1v1h-1zM26 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM16 27h1v1h-1zM18 27h2v1h-2zM21 27h1v1h-1zM24 27h3v1h-3zM28 27h1v1h-1zM0 28h7v1h-7zM9 28h2v1h-2zM12 28h1v1h-1zM14 28h2v1h-2zM17 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1z"/></svg></div></div>
+  <footer class="foot"><span>(14734) 부천시 심곡로34번길 83</span><span>TEL. 613-0460</span><span>FAX. 613-0461</span><a href="http://jisanch.org">http://jisanch.org</a></footer>
+</section>
+
+<!-- 3면 -->
+<section class="page in8 p2">
+  <div class="two">
+    <div>
+      <div class="bar"><span>주일축제 4부</span><span>오후 2:00</span></div>
+      <p class="lead">집례: 최민규 청년</p>
+      <dl class="dl"><dt>경 배 찬 양</dt><dd>다같이</dd><dt>기 도</dt><dd>김찬혁 청년</dd><dt>성 경 봉 독</dt><dd>행 26:22-23(신 233면)</dd><dt>설 교</dt><dd>오늘까지 도우신 하나님<br>김바울 목사</dd><dt>봉 헌</dt><dd>다같이</dd><dt>봉 헌 기 도</dt><dd>김바울 목사</dd><dt>파 송 찬 양</dt><dd>이곳에서</dd><dt>주 기 도 문</dt><dd>다같이</dd><dt>소 식</dt><dd>김지수 청년</dd></dl>
+    </div>
+    <div>
+      <div class="bar"><span>수요기도회</span><span>오후 7:30</span></div>
+      <p class="lead">집례: 신예찬 목사</p>
+      <dl class="dl"><dt>경 배 찬 양</dt><dd>다같이</dd><dt>기 도</dt><dd>안진희 권사</dd><dt>성 경 봉 독</dt><dd>사도행전 21:7~16(신 224면)</dd><dt>특 송</dt><dd>양육 5구역</dd><dt>설 교</dt><dd>전도자 빌립<br>정재학 목사</dd><dt>찬 송</dt><dd>425장</dd><dt>주 기 도 문</dt><dd>다같이</dd></dl>
+    </div>
+  </div>
+  <div class="two">
+    <div><div class="bar"><span>새벽기도회</span><span>오전 5:00</span></div>
+      <p class="mid">역사순으로 읽는 365 말씀대행진 / 사무엘상<br>정재학 목사, 김바울 목사<br>(유튜브 검색: 부천지산교회 또는 BAND)</p></div>
+    <div><div class="bar"><span>금요기도회</span><span>오후 8:00</span></div>
+      <p class="mid">31일(목) 오후 11시 송구영신예배<br>기도회는 가족과 함께</p></div>
+  </div>
+  <div>
+    <h3>예배 위원</h3>
+    <table><colgroup><col style="width:37%"><col style="width:25%"><col></colgroup>
+      <tr><th>다음 주일 기도</th><th>1월 헌금위원</th><th>1월 꽃꽂이헌금</th></tr>
+      <tr><td><div class="sp"><span>2부 축제 예배</span><span>이영희</span></div></td><td>① 정의용 김재원</td><td>① 김정래 이인섭 장현준</td></tr>
+      <tr><td><div class="sp"><span>3부 축제 예배</span><span>장석재</span></div></td><td>② 진수빈 김중열</td><td>② 윤이솔</td></tr>
+      <tr><td><div class="sp"><span>4부 축제 예배</span><span>김재원</span></div></td><td>③ 정의용 이석호</td><td>③ 최완철 김경수 이정빈</td></tr>
+      <tr><td><div class="sp"><span>수요 예배</span><span>이동부</span></div></td><td>④ 김윤수 김중열</td><td>④ 박덕규</td></tr>
+      <tr><td><div class="sp"><span>수요 특송</span><span>양육4</span></div></td><td>⑤ 정의용 장인상</td><td>⑤</td></tr>
+    </table>
+  </div>
+  <div>
+    <h3>성경공부</h3>
+    <table>
+      <tr><th>새가족반</th><td>화 오전 10시</td><th>신약 파노라마</th><td>주일 오후 1시 30분</td></tr>
+      <tr><th>성경공부</th><td>목 저녁 8시</td><th>전도폭발</th><td>목 오후 1시</td></tr>
+      <tr><th>제자훈련</th><td>수 저녁 8시 30분</td><th>구역강사</th><td>수요 기도회 후</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 4면 -->
+<section class="page in8">
+  <h2>생명의 말씀</h2>
+  <p class="sub serif">네가 나를 사랑하느냐?<span>요한복음 21:15~17</span></p>
+  <div class="word">
+<p>송년주일입니다. 2027년도 우리 지산교회 신앙표어는</p>
+<p>"네가 나를 사랑하느냐?"(요한복음 21:15~17)입니다.</p>
+<p>교회 설립 50주년을 보내고 새해를 맞이하면서,</p>
+<p>주님을 향한 첫사랑 회복, "내 양을 먹이라"는 사랑의 공동체,</p>
+<p>"나를 따르라"는 사명 공동체로 나아가고자 합니다.</p>
+<p>인생에는 전환점이 필요합니다.</p>
+<p>하나님은 하나님의 사람에게 꼭 필요한 복된 전환점을 허락해 주십니다.</p>
+<p>오늘의 송년주일 예배가 우리에게 복된 전환점이 될 수 있기를 소망합니다.</p>
+<p>베드로는 처음에 "사람 낚는 어부"로 부르심을 받았지만,</p>
+<p>사명과 소명을 버리고 생업으로 돌아가 고기를 잡았습니다.</p>
+<p>예수님은 처음 제자들을 찾아가셨던 갈릴리 바닷가로 다시 사랑으로 찾아오셨습니다.</p>
+<p>그리고 이제는 사람을 먹이고 치고 세우는 목양자로 그를 다시 부르셨습니다.</p>
+<p>주님은 우리를 그 모습 그대로 부르시고 다시 세우십니다.</p>
+<p>베드로가 "나는 물고기 잡으러 가겠다" 하자 다른 제자들도 그대로 따라갔습니다.</p>
+<p>먼저 믿은 사람의 영향력은</p>
+<p>나중에 믿는 사람이 그를 보고 그대로 따라 한다는 데 있습니다.</p>
+<p>그러므로 먼저 믿은 우리에게는 책임감이 있어야 합니다.</p>
+<p>우리의 말 한마디, 행동 하나가 나중에 믿는 이들을</p>
+<p>사명으로 이끌 수도, 사명에서 멀어지게 할 수도 있습니다.</p>
+<p>주님은 베드로의 실패와 연약함을 다 아시면서도 세 번이나 물으셨습니다.</p>
+<p>"네가 나를 사랑하느냐."</p>
+<p>주님이 제자를 세우시는 근본적인 원동력은 주님을 사랑함입니다.</p>
+<p>주님을 사랑하는 만큼 감당할 수 있습니다.</p>
+<p>아가페와 필레오의 차이와 상관없이,</p>
+<p>이 질문 속에는 마음을 회복시키시는 주님의 사랑이 숨어 있습니다.</p>
+<p>"내 양을 먹이라." 우리는 주님의 양이고, 사명자는 주님의 양을 돌보는 자입니다.</p>
+<p>하나님은 사명자들을 주셔서 성도를 온전하게 하여 봉사의 일을 하게 하시고</p>
+<p>그리스도의 몸을 세우십니다.</p>
+<p>봉사의 기준은 충성된 마음입니다.</p>
+<p>찬양대도 노래가 좋아서가 아니라 주님을 사랑하기에 감당하는 것입니다.</p>
+<p>부족함이 있어도 주님을 사랑하는 자를 주께서 쓰십니다.</p>
+<p>우리의 연약함과 실패조차 주님은 신앙의 길로 다시 회복시키십니다.</p>
+<p>주님을 사랑하고, 평생 영혼들을 품으며 주님과 동행하는 새해가 되기를 원합니다.</p>
+  </div>
+</section>
+
+<!-- 5면 -->
+<section class="page in8 p5">
+  <h2>말씀 새기기<small>2026년 12월 27일 주간</small></h2>
+  <div class="meta"><b>제목</b><span>네가 나를 사랑하느냐?</span><b>본문</b><span>요한복음 21:15~17</span><b>찬송</b><span>292장 주 없이 살 수 없네</span></div>
+  <div class="txt"><h3>말씀알기</h3>
+    <p>실패를 겪은 베드로를 찾아와 첫사랑을 회복시키시고 새로운 사명을 맡기신 예수 그리스도의 은혜를 알려줍니다.</p>
+    <p>베드로처럼 사명을 잃고 과거의 삶으로 돌아간 이들을 끝까지 찾아와 세우시는 주님의 한없는 사랑을 강조하며, 먼저 믿은 자의 책임감과 영향력의 중요성을 일깨워줍니다.</p>
+    <p>나아가 모든 헌신과 봉사의 근본적인 원동력은 오직 주님을 향한 사랑에 있음을 역설합니다. 비록 우리의 연약함과 허물이 있을지라도 주님은 이를 치유하시고 우리를 복된 인생의 전환점으로 인도하십니다.</p>
+    <p>이 부름에 응답하여 영혼들을 따뜻하게 돌보고 주님의 교회를 함께 세워가는 삶을 살아가야 합니다.</p>
+    <div class="q"><p>1. 다시 부르시는 주님 앞에서 내가 회복하고 싶은 '첫사랑'이나 삶의 '전환점'은 무엇인가요?</p>
+    <p>2. 먼저 믿은 자의 영향력으로 다른 이들을 사명으로 이끌고 있습니까?</p>
+    <p>3. 사명과 봉사의 근본 원동력인 주님을 사랑하는 마음이 있습니까?</p></div></div>
+  <div><h3>은혜나누기 &amp; 적용하기</h3>
+    <b>1. 본문 말씀 중 은혜 받은 말씀은?</b><div class="box"></div>
+    <b>2. 내 삶의 변화를 위해 말씀을 가지고 결단해 봅시다.</b><div class="box" style="margin-bottom:0"></div></div>
+  <div class="ol"><h3>나눔과 친교</h3>
+    <p><b>1. 헌금찬송</b> 211장 값비싼 향유를 주께 드린</p>
+    <p><b>2. 중보기도</b></p><p class="d">- 구역 식구들의 기도 제목을 놓고</p><p class="d">- 환우들을 위해서</p><p class="d">- 교회를 위해서</p>
+    <p><b>3. 주기도문</b> &nbsp;다 같이</p>
+    <p><b>4. 출석 점검 및 소식 나눔</b></p></div>
+</section>
+
+<!-- 6면 -->
+<section class="page in8 p6">
+  <h2>구역예배</h2>
+<table><colgroup><col style="width:7.3%"><col style="width:7.7%"><col style="width:7.4%"><col style="width:5.6%"><col style="width:8.4%"><col style="width:6%"><col style="width:7.6%"><col style="width:7.3%"><col style="width:7.7%"><col style="width:7.4%"><col style="width:5.6%"><col style="width:8.4%"><col style="width:6%"><col style="width:7.6%"></colgroup><tr class="g"><th colspan="7">복음 교구 구역</th><th colspan="7" class="half">교구장 : 권혁자 권사(010-2476-2151)</th></tr><tr class="h"><td>구역</td><td>구역장</td><td>모인곳</td><td>인원</td><td>헌금</td><td>성경</td><td>다음<br>장소</td><td class="half">구역</td><td>구역장</td><td>모인곳</td><td>인원</td><td>헌금</td><td>성경</td><td>다음<br>장소</td></tr><tr><td>복음1</td><td>장영희</td><td></td><td></td><td></td><td></td><td></td><td class="half">복음6</td><td>이미영</td><td>교회</td><td>4</td><td>4,000</td><td>40</td><td>교회</td></tr><tr><td>복음2</td><td>최미자</td><td>교회</td><td>2</td><td>4,000</td><td>40</td><td>교회</td><td class="half">복음7</td><td>윤진중</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>복음3</td><td>권인숙</td><td>교회</td><td>3</td><td>20,000</td><td>80</td><td>교회</td><td class="half">복음8</td><td>박봉덕</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>복음4</td><td>임영애</td><td></td><td></td><td></td><td></td><td></td><td class="half">복음9</td><td>이상하</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>복음5</td><td>김종임</td><td></td><td></td><td></td><td></td><td></td><td class="half"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr class="g"><th colspan="7">양육 교구 구역</th><th colspan="7" class="half">교구장 : 장동일 권사(010-4116-7673)</th></tr><tr><td>양육1</td><td>김애자</td><td>교회</td><td>4</td><td>8,000</td><td>150</td><td>교회</td><td class="half">양육5</td><td>안진희</td><td>교회</td><td>7</td><td>14,000</td><td>100</td><td>교회</td></tr><tr><td>양육2</td><td>이영희</td><td></td><td></td><td></td><td></td><td></td><td class="half">양육6</td><td>오정혜</td><td>교회</td><td>4</td><td>13,000</td><td>53</td><td>교회</td></tr><tr><td>양육3</td><td>김경수</td><td></td><td></td><td></td><td></td><td></td><td class="half">양육7</td><td>오인선</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>양육4</td><td>이동부</td><td>교회</td><td>3</td><td>6,000</td><td>10</td><td>교회</td><td class="half">양육8</td><td>김선희</td><td>양혜정</td><td>4</td><td></td><td>55</td><td>유승희</td></tr><tr class="g"><th colspan="7">성숙 교구 구역</th><th colspan="7" class="half">교구장 : 김미숙 권사(010-8667-5340)</th></tr><tr><td>성숙1</td><td>이현희</td><td></td><td></td><td></td><td></td><td></td><td class="half">성숙5</td><td>박현숙</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>성숙2</td><td>최희순</td><td>교회</td><td>1</td><td>2,000</td><td></td><td>교회</td><td class="half">성숙6</td><td>박선자</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>성숙3</td><td>심옥선</td><td></td><td></td><td></td><td></td><td></td><td class="half">성숙7</td><td>김여복</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>성숙4</td><td>오상희</td><td></td><td></td><td></td><td></td><td></td><td class="half"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr class="g"><th colspan="7">헌신 교구 구역</th><th colspan="7" class="half">교구장 : 민옥희 권사(010-9988-5117)</th></tr><tr><td>헌신1</td><td>홍선옥</td><td>교회</td><td>3</td><td>6,000</td><td>81</td><td>이선희</td><td class="half">헌신5</td><td>민옥희</td><td>교회</td><td>3</td><td>6,000</td><td>60</td><td>교회</td></tr><tr><td>헌신2</td><td>박명순</td><td></td><td></td><td></td><td></td><td></td><td class="half">헌신6</td><td>김지선</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>헌신3</td><td>이정자</td><td>교회</td><td>2</td><td>4,000</td><td>68</td><td>교회</td><td class="half">헌신7</td><td>윤혜성</td><td>교회</td><td>5</td><td>5,000</td><td>88</td><td>교회</td></tr><tr><td>헌신4</td><td>최계자</td><td>교회</td><td>2</td><td>4,000</td><td>48</td><td>교회</td><td class="half">헌신8</td><td>최민희</td><td></td><td></td><td></td><td></td><td></td></tr><tr class="g"><th colspan="7">선교 교구 구역</th><th colspan="7" class="half">교구장 : 오원선 안수집사(010-8775-0767)</th></tr><tr><td>선교1</td><td>김원식</td><td></td><td></td><td></td><td></td><td></td><td class="half">선교5</td><td>정은섭</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>선교2</td><td>최완철</td><td></td><td></td><td></td><td></td><td></td><td class="half">선교6</td><td>윤재현</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>선교3</td><td>김춘도</td><td></td><td></td><td></td><td></td><td></td><td class="half"></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr class="tot0"><td>선교4</td><td>오원선</td><td></td><td></td><td></td><td></td><td></td><td colspan="3" class="half"><b>총 계</b></td><td><b>47</b></td><td><b>96,000</b></td><td><b>873</b></td><td><b></b></td></tr></table>
+  <div><h3 class="c" style="margin-bottom:1mm">우리 교회가 선교하는 교회</h3>
+  <table class="ms">
+    <tr><td>남아공화국(김영암)</td><td>캄보디아(김응수)</td><td>사이판(왕영춘)</td><td>조지아(이성국)</td></tr>
+    <tr><td>태국(조영선)</td><td>튀니지(이원규)</td><td>태국(총여전도회)</td><td>일본(청소년부)</td></tr>
+    <tr><td>총회 국내 선교</td><td>서울신학대학교</td><td>한국카운슬링센터</td><td>일본 선교회</td></tr>
+    <tr><td>부천기독교총연합회</td><td>북한선교위원회</td><td>한국 외국인 선교회</td><td>문준경 순교기념관</td></tr>
+    <tr><td>예수전도단</td><td>성결 섬김 마당</td><td>소사 경찰서</td><td>창대교회</td></tr>
+    <tr><td>실로암교회</td><td>영광교회</td><td>좋은교회</td><td>미단시티교회</td></tr>
+  </table></div>
+</section>
+
+<!-- 7면 -->
+<section class="page in8 p7">
+  <h2>하나님께 봉헌하신 성도</h2>
+  <p class="give">헌금은 들어오실 때에 헌금함에 직접 넣어 주십시오.<br><b>온라인 계좌번호</b> 국민 260201-04-160381 &lt;기독교대한성결교회 지산교회&gt;</p>
+  <div><h3>십일조</h3><div class="names"><span>신예찬</span><span>곽유정</span><span>최대진</span><span>박흥병</span><span>오인선</span><span>김춘화</span><span>박순자</span><span>윤재현</span><span>이미리</span><span>김수수</span><span>류미숙</span><span>김중열</span><span>김종임</span><span>김희형</span><span>이영희</span><span>하재복</span><span>신영복</span><span>유재숙</span><span>원숙연</span><span>임종숙</span><span>김선자</span><span>박희도</span><span>윤혜원</span><span>박미현</span><span>김부애</span><span>김세정</span><span>박미현</span><span>무&emsp;명</span></div></div>
+  <div><h3>감사헌금</h3><div class="names"><span>정재학</span><span>신훈희</span><span>신예찬</span><span>곽유정</span><span>김바울</span><span>김소희</span><span>진상화</span><span>박명순</span><span>박흥병</span><span>오인선</span><span>김춘도</span><span>조복형</span><span>이인섭</span><span>심옥선</span><span>장석재</span><span>전순단</span><span>김중열</span><span>김종임</span><span>최완철</span><span>김경수</span><span>유병인</span><span>홍선옥</span><span>강성식</span><span>장동일</span><span>이미옥</span><span>박유미</span><span>황대성</span><span>양혜정</span><span>김기연</span><span>이남구</span><span>박정찬</span><span>이영주</span><span>박예섬</span><span>박한음</span><span>이복자</span><span>임영애</span><span>정해경</span><span>박현복</span><span>김희숙</span><span>임종숙</span><span>권민서</span><span>김용준</span><span>김용현</span><span>김영애</span><span>서기환</span><span>권명순</span><span>서세광</span><span>서선교</span><span>이종훈</span><span>조은지</span><span>장은총</span><span>장은찬</span><span>이금성</span><span>김형선</span><span>이민선</span><span>김진옥</span><span>윤기애</span><span>김주순</span><span>김상진</span><span>신민철</span><span>신원선</span><span>김세정</span><span>이세진</span></div></div>
+  <div><h3>선교헌금</h3><div class="names"><span>신예찬</span><span>곽유정</span><span>박흥병</span><span>오인선</span><span>최완철</span><span>김경수</span><span>하재복</span><span>신영복</span><span>김윤수</span><span>이동부</span><span>김중열</span><span>김종임</span><span>이현아</span><span>김선자</span><span>김용준</span><span>김용현</span><span>유재숙</span><span>민경애</span><span>노경미</span><span>이미영</span><span>김연자</span><span>민경애</span></div></div>
+  <div class="one"><h3>건축헌금</h3><p><span>박흥병</span><span>오인선</span><span>김선자</span></p></div>
+  <div class="one"><h3>특별헌금</h3><p><span>최완철</span><span>김경수</span><span>강성식</span><span>장동일</span><span>이용호</span></p></div>
+  <div class="one"><h3>장학헌금</h3><p><span>박흥병</span><span>오인선</span></p></div>
+  <div style="border-top:.3mm solid var(--line);padding-top:4mm">
+    <div class="one"><h3 class="d">야긴과 보아스 기도회</h3><p>목요일 저녁 8시</p></div>
+    <h3 class="d" style="margin:1.5mm 0">불기둥 중보 기도회(오전 오후)</h3>
+    <table><colgroup><col style="width:14mm"><col><col style="width:14mm"><col></colgroup>
+      <tr><th>요일</th><th>담당</th><th>요일</th><th>담당</th></tr>
+      <tr><th>월</th><td>박선자 김선희 신예찬</td><th>목</th><td>유승희 이영희 권명순</td></tr>
+      <tr><th>화</th><td>조복형 심옥선 최희순</td><th>금</th><td>박명순 김지선 안진희</td></tr>
+      <tr><th>수</th><td>민경애 이귀남 박연숙</td><th>토</th><td>구영숙 김바울 최대진</td></tr>
+    </table>
+    <p class="c" style="margin-top:3mm"><b>누구든지 기도해 드립니다. (긴급기도)</b><br>긴급한 기도제목이 있으신 분들은 중보기도 카드를 작성해서 제출해 주세요.<br>전화요청도 가능합니다(032-613-0460)</p>
+  </div>
+</section>
+
+<!-- 8면 -->
+<section class="page in8 p8">
+  <div><h3>예배 안내</h3>
+    <div class="two" style="gap:0 5mm">
+    <table class="t1"><colgroup><col style="width:46%"><col></colgroup>
+      <tr><th>구분</th><th>시간</th></tr>
+      <tr><td>주일 축제예배 1부</td><td><span class="tm">오전<i>7:30</i><span>본당</span></span></td></tr>
+      <tr><td>주일 축제예배 2부</td><td><span class="tm">오전<i>9:00</i><span>본당</span></span></td></tr>
+      <tr><td>주일 축제예배 3부</td><td><span class="tm">오전<i>11:00</i><span>본당</span></span></td></tr>
+      <tr><td>주일 축제예배 4부</td><td><span class="tm">오후<i>2:00</i><span>본당</span></span></td></tr>
+      <tr><td>수요 기도회</td><td><span class="tm">저녁<i>7:30</i><span>본당</span></span></td></tr>
+      <tr><td>금요 기도회</td><td><span class="tm">저녁<i>8:00</i><span>본당</span></span></td></tr>
+      <tr><td>새벽 기도회</td><td><span class="tm">월-금<i>5:00</i><span>본당</span></span></td></tr>
+    </table>
+    <table class="t1" style="height:100%"><colgroup><col style="width:36%"><col></colgroup>
+      <tr><th>구분</th><th>시간</th></tr>
+      <tr><td>새싹꿈터<br>유치부</td><td class="l">오전 11:00 &nbsp; 교육관 1층</td></tr>
+      <tr><td>열매꿈터<br>어린이부</td><td class="l">오전 10:50 &nbsp; 1층 기도실</td></tr>
+      <tr><td>비상꿈터<br>청소년부</td><td class="l">오전 9:00 &nbsp; 교육관 2층</td></tr>
+      <tr><td>이러나리<br>청년부</td><td class="l">오후 2:00 &nbsp; 교육관 2층</td></tr>
+    </table></div></div>
+  <div><h3>행사 안내 및 계획</h3>
+    <div class="plan">
+      <div><h4>12월 행사 계획</h4><dl><dt>1일(화)</dt><dd>온가족 새벽기도회(헌신) /<br>정오 1분 기도하기</dd><dt>5일(토)</dt><dd>교회김장</dd><dt>6일(주)</dt><dd>성찬식 / 인사, 예산당회</dd><dt>7일(월)</dt><dd>부천 교역자회(지산교회)</dd><dt>13일(주)</dt><dd>후반기 직원회 / 성서주일</dd><dt>20일(주)</dt><dd>제50차 사무총회</dd><dt>23일(수)</dt><dd>성탄축하발표회<br>교회학교 수료 진급예배</dd><dt>25일(금)</dt><dd>성탄축하예배</dd><dt>27일(주)</dt><dd>송년주일</dd><dt>31일(목)</dt><dd>송구영신예배</dd></dl></div>
+      <div><h4>1월 행사 계획</h4><dl><dt>1일(금)</dt><dd>신정 / 정오 1분 기도하기</dd><dt>3일(주)</dt><dd>신년축하주일 / 성찬식<br>임직자 헌신예배</dd><dt>8일(금)</dt><dd>청소년부·청년부 연합수련회<br>(청소년부 -10일, 청년부 -9일)</dd><dt>10일(주)</dt><dd>3040 비전모임</dd><dt>15일(금)</dt><dd>구역임원 및 기관장 수련회</dd><dt>17일(주)</dt><dd>선교헌금 약정주일 /<br>사랑의 쌀 나눔 운동</dd></dl></div>
+    </div></div>
+  <div><h3>교회를 섬기는 분</h3>
+    <div class="ppl" style="border-top:.5mm solid var(--green);padding-top:2.5mm">
+      <dl><dt>담 임 목 사</dt><dd>정재학</dd><dt>부 목 사</dt><dd>신예찬 김바울 김영웅</dd><dt>협 동 목 사</dt><dd>황헌영</dd><dt>전 도 사</dt><dd>최대진 이동호 김예은</dd><dt>선 교 사</dt><dd>김영암 이윤우(남아공화국)<br>김응수 조은혜(캄보디아)<br>왕영춘 김숙경(사이판)<br>이원규 김경희(튀니지)<br>이성국 서지연(조지아)<br>박영헌 조영선(태국)</dd></dl>
+      <dl><dt>원 로 목 사</dt><dd>김영모</dd><dt>장 로</dt><dd>박흥병 김춘도 이인섭 장석재</dd><dt>원 로 장 로</dt><dd>진상화</dd><dt>명 예 장 로</dt><dd>이행일 김영식 장영남<br>김춘화 김유식</dd><dt>찬 양 지 휘</dt><dd>이재중 유병인 조복형</dd><dt>반 주 자</dt><dd>신지원 남궁서연 이미리<br>성윤지 김연주 윤혜원</dd></dl>
+    </div></div>
+</section>
+</body>
+</html>
